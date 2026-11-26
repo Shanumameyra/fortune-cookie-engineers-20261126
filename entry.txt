@@ -1,0 +1,1 @@
+You will spend a week hunting a bug caused by a missing semicolon in a language with no semicolons.
